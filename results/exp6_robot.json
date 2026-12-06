@@ -1,0 +1,112 @@
+{
+  "n_demo": 100000,
+  "steps": 100,
+  "radius": 0.8,
+  "rows": [
+    {
+      "c": -1.0,
+      "reg_w": [
+        -0.9840098200073433,
+        -0.0034993359450203798
+      ],
+      "reg_collides": true,
+      "fm_collision_rate": 0.004,
+      "fm_frac_above": 0.538,
+      "fm_mean_abs_y": 1.5934214054734084
+    },
+    {
+      "c": -0.75,
+      "reg_w": [
+        -0.7455507100196815,
+        -0.0038018667058278043
+      ],
+      "reg_collides": true,
+      "fm_collision_rate": 0.0,
+      "fm_frac_above": 0.521,
+      "fm_mean_abs_y": 1.5983366587023886
+    },
+    {
+      "c": -0.5,
+      "reg_w": [
+        -0.5004416164011726,
+        -0.004129158634992793
+      ],
+      "reg_collides": true,
+      "fm_collision_rate": 0.001,
+      "fm_frac_above": 0.523,
+      "fm_mean_abs_y": 1.5824710018788013
+    },
+    {
+      "c": -0.25,
+      "reg_w": [
+        -0.2508553408818805,
+        -0.004472879997406656
+      ],
+      "reg_collides": true,
+      "fm_collision_rate": 0.0,
+      "fm_frac_above": 0.536,
+      "fm_mean_abs_y": 1.5872905018275716
+    },
+    {
+      "c": 0.0,
+      "reg_w": [
+        0.0008340389240630783,
+        -0.0048236489329773775
+      ],
+      "reg_collides": true,
+      "fm_collision_rate": 0.0,
+      "fm_frac_above": 0.505,
+      "fm_mean_abs_y": 1.5841113656628563
+    },
+    {
+      "c": 0.25,
+      "reg_w": [
+        0.2521550571319096,
+        -0.0051715888765724435
+      ],
+      "reg_collides": true,
+      "fm_collision_rate": 0.0,
+      "fm_frac_above": 0.538,
+      "fm_mean_abs_y": 1.587341000968232
+    },
+    {
+      "c": 0.5,
+      "reg_w": [
+        0.5006530227005412,
+        -0.005506947415597076
+      ],
+      "reg_collides": true,
+      "fm_collision_rate": 0.0,
+      "fm_frac_above": 0.53,
+      "fm_mean_abs_y": 1.5689308813058898
+    },
+    {
+      "c": 0.75,
+      "reg_w": [
+        0.7440024056355866,
+        -0.005820701403347009
+      ],
+      "reg_collides": true,
+      "fm_collision_rate": 0.003,
+      "fm_frac_above": 0.498,
+      "fm_mean_abs_y": 1.5649779377643729
+    },
+    {
+      "c": 1.0,
+      "reg_w": [
+        0.9801057301526472,
+        -0.00610507394025918
+      ],
+      "reg_collides": true,
+      "fm_collision_rate": 0.003,
+      "fm_frac_above": 0.504,
+      "fm_mean_abs_y": 1.5656970299555337
+    }
+  ],
+  "summary": {
+    "reg_collision_rate": 1.0,
+    "fm_collision_rate": 0.0012222222222222222,
+    "fm_frac_above": 0.5214444444444444,
+    "reg_max_abs_y": 0.00610507394025918
+  }
+}
