@@ -84,7 +84,7 @@ def main():
         sd_ratio_max=float(ratio.max())))
 
     # ---------------- figure ----------------
-    fig, axs = plt.subplots(1, 2, figsize=(7.0, 2.6), gridspec_kw=dict(wspace=0.28, width_ratios=[1.6, 1]))
+    fig, axs = plt.subplots(1, 2, figsize=(7.0, 2.3), gridspec_kw=dict(wspace=0.28, width_ratios=[1.6, 1]))
     ax = axs[0]
     for mc, col, lab in [(mc_d, style.ORANGE, r"MC of $\mathbb{E}[\varphi'(X_t)D]$"),
                          (mc_v, style.AQUA, r"MC of $\mathbb{E}[\varphi'(X_t)v_t(X_t)]$")]:

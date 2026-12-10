@@ -58,7 +58,7 @@ def main():
     dump("exp1_regression", dict(m=M, s=S, n=N_TRAIN, reps=REPS, rows=rows, losses=losses))
 
     # ---------------- figure ----------------
-    fig = plt.figure(figsize=(7.0, 4.6))
+    fig = plt.figure(figsize=(7.0, 4.0))
     gs = fig.add_gridspec(2, 3, height_ratios=[1, 1], hspace=0.55, wspace=0.32)
     show_t = [0.25, 0.5, 0.75]
     for j, t in enumerate(show_t):

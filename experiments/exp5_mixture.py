@@ -108,7 +108,7 @@ def main():
         results={k: {kk: vv for kk, vv in v.items() if kk != "samples"} for k, v in out.items()}))
 
     # ---------------- figure ----------------
-    fig = plt.figure(figsize=(7.0, 4.9))
+    fig = plt.figure(figsize=(7.0, 4.1))
     gs = fig.add_gridspec(2, 3, height_ratios=[1.2, 1], hspace=0.5, wspace=0.3)
     tt = np.linspace(0, 1, 121)
     xs = np.linspace(-4, 4, 300)

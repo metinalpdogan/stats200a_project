@@ -107,7 +107,7 @@ def main():
                                           slope_n=slope_n, slope_N=slope_N, reps=REPS))
 
     # ---------------- figure ----------------
-    fig, axs = plt.subplots(1, 2, figsize=(7.0, 2.8), gridspec_kw=dict(wspace=0.3))
+    fig, axs = plt.subplots(1, 2, figsize=(7.0, 2.5), gridspec_kw=dict(wspace=0.3))
     ax = axs[0]
     Ns = np.array([d["N"] for d in disc])
     ax.loglog(Ns, [d["w2"] for d in disc], "o-", color=style.BLUE, ms=4, label="exact field + Euler")

@@ -70,7 +70,7 @@ def main():
     xs = np.linspace(-3.2, 4.0, 300)
     _, tz, zpath = euler(lambda t, z: g.velocity(t, z, M, S), a0, 100, return_path=True)
 
-    fig = plt.figure(figsize=(7.0, 4.9))
+    fig = plt.figure(figsize=(7.0, 4.1))
     gs = fig.add_gridspec(2, 4, height_ratios=[1.25, 1], hspace=0.5, wspace=0.42)
     ax1 = fig.add_subplot(gs[0, :2])
     ax2 = fig.add_subplot(gs[0, 2:], sharey=ax1)
@@ -104,7 +104,7 @@ def main():
         ax.grid(False)
         if j == 0:
             fig.legend(*ax.get_legend_handles_labels(), loc="lower center", ncol=3,
-                       bbox_to_anchor=(0.5, 0.01), fontsize=7.5)
+                       bbox_to_anchor=(0.5, -0.05), fontsize=7.5)
     style.save(fig, "fig_paths")
 
 
