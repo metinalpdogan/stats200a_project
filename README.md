@@ -40,6 +40,7 @@ run_all.py          reproduces every figure and number
 | `exp4_weak_continuity.py` | numerical check of the weak continuity equation | `fig_weak_continuity` |
 | `exp5_mixture.py` | two-Gaussian mixture target: exact, neural-network and affine fields | `fig_mixture` |
 | `exp6_robot.py` | toy robot waypoints: ordinary regression vs. flow matching | `fig_robot` |
+| `make_robot_gif.py` | animation of the robot task for the slides (not part of `run_all.py`, ~2 min) | `robot_flow.gif` |
 
 ## Reproduce
 
